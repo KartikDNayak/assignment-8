@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container{
+            background-color:#000;
+            color:white;
+            padding:40px 8%;
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .column{
+            flex:1;
+            min-width:200px;
+            margin-bottom:20px;
+        }
+
+        .column h3{
+            margin-bottom:15px;
+            font-size:18px;
+        }
+
+        .column ul{
+            list-style:none;
+            padding:0;
+            margin:0;
+        }
+
+        .column ul li{
+            margin-bottom:10px;
+        }
+
+        .column ul li a{
+            text-decoration:none;
+            color:#2dbfc4;
+            font-size:15px;
+        }
+
+        .column ul li a:hover{
+            text-decoration:underline;
+        }
+
+        .newsletter{
+            display:flex;
+            background-color:#2f7f86;
+            border-radius:6px;
+            overflow:hidden;
+            margin-top:10px;
+            max-width:300px;
+        }
+
+        .newsletter input{
+            flex:1;
+            padding:10px;
+            border:none;
+            outline:none;
+            background-color:#2f7f86;
+            color:white;
+        }
+
+        .newsletter input::placeholder{
+            color:#cfdede;
+        }
+
+        .newsletter button{
+            background-color:black;
+            color:white;
+            border:none;
+            margin: 6px 9px 6px 3px;
+            cursor:pointer;
+            padding: 9px;
+            border-radius: 5px;
+        }
+
+        .newsletter button:hover{
+            background-color:#333;
+        }
+
+        h1{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Adding the footer</h1>
+    <footer>
+        <div class="container">
+
+            <div class="column">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Company</a></li>
+                    <li><a href="#">Press & Blog</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Press & Blog</a></li>
+                    <li><a href="#">Feedbacks</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="#">Student Discount</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h3>Newsletter</h3>
+                <div class="newsletter">
+                    <input type="text" placeholder="Enter your text">
+                    <button>SEARCH</button>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>

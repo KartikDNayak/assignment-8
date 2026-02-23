@@ -1,4 +1,4 @@
-# Assignment 5 – Web Development Tasks
+# Assignment 8 – Web Development Tasks
 
 This repository contains assignment 8 in three parts built using **HTML and CSS**.
 
